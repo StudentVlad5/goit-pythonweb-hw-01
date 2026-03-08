@@ -5,6 +5,7 @@ from .src.service import LibraryManager
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger(__name__)
 
+
 def main():
     library = Library()
     manager = LibraryManager(library)
@@ -31,6 +32,7 @@ def main():
                 break
             case _:
                 logger.error("Invalid command.")
+
 
 if __name__ == "__main__":
     main()

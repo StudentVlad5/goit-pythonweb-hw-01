@@ -1,6 +1,7 @@
 from .interfaces import LibraryInterface
 from .models import Book
 
+
 class LibraryManager:
     def __init__(self, library: LibraryInterface):
         self.library = library

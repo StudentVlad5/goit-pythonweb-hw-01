@@ -2,6 +2,7 @@ from abc import ABC, abstractmethod
 from typing import List
 from .models import Book
 
+
 class LibraryInterface(ABC):
     @abstractmethod
     def add_book(self, book: Book) -> None:

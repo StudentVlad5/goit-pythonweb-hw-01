@@ -5,6 +5,7 @@ from .src.factories import USVehicleFactory, EUVehicleFactory
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
+
 def run_factory_demo():
     us_factory = USVehicleFactory()
     eu_factory = EUVehicleFactory()
@@ -18,6 +19,7 @@ def run_factory_demo():
 
     for vehicle in vehicles:
         vehicle.start_engine()
+
 
 if __name__ == "__main__":
     run_factory_demo()

@@ -5,6 +5,7 @@ from .models import Book
 
 logger = logging.getLogger(__name__)
 
+
 class Library(LibraryInterface):
     def __init__(self) -> None:
         self.books: List[Book] = []

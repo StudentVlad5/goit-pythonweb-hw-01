@@ -1,5 +1,6 @@
 from abc import ABC, abstractmethod
 
+
 class Vehicle(ABC):
     def __init__(self, make: str, model: str, spec: str):
         self.make = make
@@ -9,6 +10,7 @@ class Vehicle(ABC):
     @abstractmethod
     def start_engine(self) -> None:
         pass
+
 
 class VehicleFactory(ABC):
     @abstractmethod
